@@ -1,0 +1,87 @@
+{
+  "name": "SystemLineage Compliance Deadline Index",
+  "version": "1.0",
+  "generated": "2026-12-19",
+  "license": "CC BY 4.0 — attribute SystemLineage with a link to https://systemlineage.com/deadlines/",
+  "note": "Every date is taken from the primary official source in source_url and was last verified on the date in last_verified. Summaries are not legal advice.",
+  "deadlines": [
+    {
+      "id": "eudr-application-2026",
+      "mandate": "EU Deforestation Regulation (EUDR) — entry into application",
+      "date": "2026-12-30",
+      "jurisdiction": "European Union",
+      "applies_to": "Operators and traders placing, making available or exporting relevant commodities and products (cattle, cocoa, coffee, oil palm, rubber, soya and wood) on the EU market — all companies except most micro- and small operators (see 30 June 2027 row). Micro- or small operators already covered by the EU Timber Regulation are in this earlier group.",
+      "due": "EUDR obligations enter into application: relevant products must be deforestation-free, produced in accordance with the relevant legislation of the country of production, and covered by a due diligence statement before placing on, making available on, or exporting from the EU market.",
+      "source_name": "European Commission report on the EUDR simplification review (EUR-Lex, COM(2026) 191)",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026DC0191",
+      "software_name": "EUDR Due Diligence Software",
+      "software_url": "https://systemlineage.com/software/eudr-due-diligence-software/",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "cpsc-efiling-ftz-2027",
+      "mandate": "CPSC eFiling of Certificates of Compliance — Foreign Trade Zone entries",
+      "date": "2027-01-08",
+      "jurisdiction": "United States",
+      "applies_to": "Importers of CPSC-regulated consumer products imported into a Foreign Trade Zone (FTZ) and later entered for consumption, warehousing or distribution in U.S. commerce. (General imports already had to eFile from 8 July 2026.)",
+      "due": "Electronically file Certificate of Compliance data with U.S. Customs and Border Protection through ACE at entry, under the revised 16 CFR part 1110. eFiling does not create new testing or certification obligations; it changes how existing certificate data is transmitted.",
+      "source_name": "U.S. Consumer Product Safety Commission — Certificates of Compliance and eFiling guidance",
+      "source_url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Certificates",
+      "software_name": "CPSC eFiling Software",
+      "software_url": "https://systemlineage.com/software/cpsc-efiling-software/",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "uk-heat-network-registration-2027",
+      "mandate": "UK heat network registration with Ofgem",
+      "date": "2027-01-26",
+      "jurisdiction": "Great Britain (England, Scotland and Wales)",
+      "applies_to": "Operators and suppliers of relevant heat networks who commenced regulated activity on or before 26 January 2027 (deemed authorised under the Heat Networks (Market Framework) Regulations 2025).",
+      "due": "Register each relevant heat network with Ofgem through its digital service, providing organisation, ownership, financial resilience and consumer protection details. Ofgem states failure to register by the deadline breaches a condition of authorisation and may lead to compliance action.",
+      "source_name": "Ofgem — Heat networks: who should register",
+      "source_url": "https://www.ofgem.gov.uk/low-carbon/heat-networks/who-should-register",
+      "software_name": "Heat Network Compliance Software",
+      "software_url": "https://systemlineage.com/software/heat-network-compliance-software/",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "eu-battery-passport-2027",
+      "mandate": "EU battery passport (Regulation (EU) 2023/1542, Article 77)",
+      "date": "2027-02-18",
+      "jurisdiction": "European Union",
+      "applies_to": "Economic operators placing on the market or putting into service each LMT battery, each industrial battery with a capacity greater than 2 kWh, and each electric vehicle battery.",
+      "due": "Each in-scope battery must have an electronic record (battery passport) containing the Annex XIII model and individual-battery information, accessible through the QR code / unique identifier attributed by the operator placing it on the market.",
+      "source_name": "EUR-Lex — Regulation (EU) 2023/1542, Article 77 (consolidated text)",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/1542/2024-07-18",
+      "software_name": "Battery Passport Software",
+      "software_url": "https://systemlineage.com/software/battery-passport-software/",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "uk-packaging-epr-reporting-2027",
+      "mandate": "UK packaging EPR — packaging data reporting (and small-producer registration)",
+      "date": "2027-04-01",
+      "jurisdiction": "United Kingdom",
+      "applies_to": "Large producers (report 1 July–31 December 2026 packaging data) and small producers (report 1 January–31 December 2026 data; also the annual small-producer registration and registration-fee deadline). Large producers whose only activity is selling filled packaging directly to an end user also have until this date to submit their 2027 registration application.",
+      "due": "Submit packaging data through the Report packaging data service by 1 April 2027. Reported data drives large producers' packaging waste disposal fee liability for the assessment year starting 1 April; this date is the reporting/registration deadline, not a single fee-payment date for every producer.",
+      "source_name": "GOV.UK — Packaging data: check reporting periods and submission deadlines",
+      "source_url": "https://www.gov.uk/guidance/packaging-data-check-reporting-periods-and-submission-deadlines",
+      "software_name": "Packaging EPR Software",
+      "software_url": "https://systemlineage.com/software/packaging-epr-software/",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "eudr-micro-small-2027",
+      "mandate": "EU Deforestation Regulation (EUDR) — micro- and small operators",
+      "date": "2027-06-30",
+      "jurisdiction": "European Union",
+      "applies_to": "Most micro- or small operators placing, making available or exporting relevant commodities and products (cattle, cocoa, coffee, oil palm, rubber, soya and wood) on the EU market. Exception: micro- or small operators already covered by the EU Timber Regulation entered into application on 30 December 2026.",
+      "due": "EUDR obligations enter into application for this group, including deforestation-free and legality requirements and due diligence statements for relevant products.",
+      "source_name": "European Commission report on the EUDR simplification review (EUR-Lex, COM(2026) 191)",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026DC0191",
+      "software_name": "EUDR Due Diligence Software",
+      "software_url": "https://systemlineage.com/software/eudr-due-diligence-software/",
+      "last_verified": "2026-12-19"
+    }
+  ]
+}

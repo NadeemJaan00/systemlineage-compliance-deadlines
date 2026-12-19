@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "SystemLineage Compliance Deadline Index"
+message: "If you use this dataset, please cite it as below."
+type: dataset
+authors:
+  - name: "SystemLineage"
+url: "https://systemlineage.com/deadlines/"
+license: CC-BY-4.0
+version: "2026-12-19"
+date-released: "2026-12-19"
